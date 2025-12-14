@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Createx Construction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- favicon -->
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FF5A30'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' fill='white' font-size='36' font-family='Arial' font-weight='700'%3EX%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="top">
+    <section class="header__inner">
+      <!-- logo -->
+      <a class="logo" href="#top" aria-label="Home">CREATE<span>X</span></a>
+
+      <!-- nav -->
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <!-- contacts -->
+      <address class="contacts" aria-label="Contacts">
+        <a class="contact" href="tel:+14055550128">
+          <span class="contact__icon" aria-hidden="true">
+            <img class="contact__icon-img" src="images/IPhone.png" alt="">
+          </span>
+          <span class="contact__text">
+            <span class="contact__title">Call us</span>
+            <span class="contact__value">(405) 555-0128</span>
+          </span>
+        </a>
+
+        <a class="contact" href="mailto:hello@createx.com">
+          <span class="contact__icon" aria-hidden="true">
+            <img class="contact__icon-img" src="images/email.png" alt="">
+          </span>
+          <span class="contact__text">
+            <span class="contact__title">Talk to us</span>
+            <span class="contact__value">hello@createx.com</span>
+          </span>
+        </a>
+      </address>
+    </section>
+  </header>
+
+  <main>
+    <!-- ===== HERO (ONE SLIDE, NO SLIDER) ===== -->
+    <section class="hero" aria-label="Hero section">
+      <section class="hero__wrap">
+        <!-- ФОНОВАЯ КАРТИНКА -->
+        <img class="hero__bg" src="images/hero.jpg" alt="">
+
+        <!-- overlay -->
+        <span class="hero__overlay" aria-hidden="true"></span>
+
+        <button class="slider-arrow slider-arrow--left" aria-label="Previous slide">←</button>
+        <button class="slider-arrow slider-arrow--right" aria-label="Next slide">→</button>
+
+        <!-- content -->
+        <section class="hero__content">
+          <h1 class="hero__title">
+            CREATE<span>X</span><br>
+            CONSTRUCTION
+          </h1>
+
+          <p class="hero__text">
+            Cras ultrices leo vitae non viverra. Fringilla nisi quisque consequat,
+            dignissim vitae proin ipsum sed. Pellentesque nec turpis purus eget pellentesque
+            integer ipsum elementum felis.
+          </p>
+
+          <nav class="hero__buttons" aria-label="Hero actions">
+            <a class="btn btn--ghost" href="#about">LEARN MORE ABOUT US</a>
+            <a class="btn btn--primary" href="#contacts">SUBMIT REQUEST</a>
+          </nav>
+
+          <!-- steps (static) -->
+          <section class="slider-scale" aria-label="Slider scale">
+            <p class="slider-scale__numbers" aria-hidden="true">
+              <span class="is-active">01</span>
+              <span>02</span>
+              <span>03</span>
+              <span>04</span>
+            </p>
+
+            <p class="slider-scale__line" aria-hidden="true">
+              <span class="slider-scale__line-active"></span>
+            </p>
+          </section>
+        </section>
+      </section>
+    </section>
+
+    <!-- ===== ABOUT + VIDEO + VALUES ===== -->
+    <section class="about" id="about" aria-label="About Createx">
+      <header class="section-head">
+        <h2 class="section-title">We are Createx Construction Bureau</h2>
+        <p class="section-subtitle">We are rightfully considered to be the best construction company in the USA.</p>
+      </header>
+
+      <!-- video preview (image + overlay + play/mute icons) -->
+      <figure class="video">
+        <img class="video__img" src="images/video.jpg" alt="">
+
+        <span class="video__overlay" aria-hidden="true"></span>
+
+        <span class="video__play" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M9 7.5V16.5L17 12L9 7.5Z" fill="white"/>
+          </svg>
+        </span>
+
+        <span class="video__mute" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M11 8L8.5 10H6v4h2.5L11 16V8Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M16 9l5 6" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M21 9l-5 6" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+      </figure>
+
+      <header class="section-head section-head--spaced">
+        <h3 class="section-title section-title--small">Our core values</h3>
+        <p class="section-subtitle">Our mission is to set the highest standards for construction sphere.</p>
+      </header>
+
+      <section class="values" aria-label="Core values">
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">
+            <img class="value__icon-img" src="images/ic-like.png" alt="">
+          </span>
+          <h4 class="value__title">Quality</h4>
+          <p class="value__text">Culpa nostrud commodo ea consequat aliquip reprehenderit.</p>
+        </article>
+
+        <article class="value value--mid">
+          <span class="value__icon" aria-hidden="true">
+            <img class="value__icon-img" src="images/ic-hand.png" alt="">
+          </span>
+          <h4 class="value__title">Safety</h4>
+          <p class="value__text">Anim reprehenderit sint voluptate exercitation adipisicing laborum.</p>
+        </article>
+
+        <article class="value">
+          <span class="value__icon" aria-hidden="true">
+            <img class="value__icon-img" src="images/ic-slippers.png" alt="">
+          </span>
+          <h4 class="value__title">Comfort</h4>
+          <p class="value__text">Sit veniam aute dolore adipisicing nulla sit.</p>
+        </article>
+      </section>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services" aria-label="Our services">
+      <!-- ОКНО-ФОРМА -->
+      <aside class="services__float" aria-label="Quick question form">
+        <section class="services__float-inner">
+          <h3 class="services__form-title">Want to know more? Ask us a question:</h3>
+
+          <form class="services__form" action="#" method="post">
+            <label class="s-field">
+              <span class="s-field__label">Name</span>
+              <input class="s-field__input" type="text" name="name" placeholder="Your name">
+            </label>
+
+            <label class="s-field">
+              <span class="s-field__label">Phone</span>
+              <input class="s-field__input" type="tel" name="phone" placeholder="Your phone">
+            </label>
+
+            <label class="s-field s-field--wide">
+              <span class="s-field__label">Message</span>
+              <input class="s-field__input" type="text" name="message" placeholder="Your message">
+            </label>
+
+            <button class="services__send" type="submit">SEND</button>
+          </form>
+        </section>
+      </aside>
+
+      <!-- ОСНОВНАЯ ЧАСТЬ -->
+      <section class="services__body">
+        <section class="services__inner">
+          <header class="services__head">
+            <h2 class="services__title">Our services</h2>
+            <p class="services__subtitle">
+              Createx Construction Bureau is a construction giant with a full range of construction services.
+            </p>
+          </header>
+
+          <section class="services__grid" aria-label="Services grid">
+            <article class="service-card">
+              <span class="service-card__icon" aria-hidden="true">
+                <img src="images/ic-construction.png" alt="">
+              </span>
+              <h4 class="service-card__title">Construction</h4>
+            </article>
+
+            <article class="service-card">
+              <span class="service-card__icon" aria-hidden="true">
+                <img src="images/ic-plan.png" alt="">
+              </span>
+              <h4 class="service-card__title">Project Development</h4>
+            </article>
+
+            <article class="service-card service-card--featured">
+              <img class="service-card__bg" src="images/services-interior.jpg" alt="">
+              <span class="service-card__overlay" aria-hidden="true"></span>
+
+              <section class="service-card__content">
+                <span class="service-card__icon service-card__icon--white" aria-hidden="true">
+                  <img src="images/ic-pantone.png" alt="">
+                </span>
+                <h4 class="service-card__title service-card__title--white">Interior Design</h4>
+              </section>
+            </article>
+
+            <article class="service-card">
+              <span class="service-card__icon" aria-hidden="true">
+                <img src="images/ic-painting.png" alt="">
+              </span>
+              <h4 class="service-card__title">Repairs</h4>
+            </article>
+          </section>
+
+          <section class="services__footer" aria-label="Services footer">
+            <p class="services__cta">Learn more about our services</p>
+            <a class="services__btn" href="#work">VIEW SERVICES</a>
+          </section>
+        </section>
+      </section>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="work" aria-label="Selected projects">
+      <section class="projects__inner">
+        <header class="projects__head">
+          <h2 class="projects__title">
+            Browse our selected projects<br>
+            and learn more about our work
+          </h2>
+
+          <p class="projects__arrows" aria-hidden="true">
+            <span class="projects__arrow">←</span>
+            <span class="projects__arrow projects__arrow--active">→</span>
+          </p>
+        </header>
+
+        <section class="projects__grid" aria-label="Projects grid">
+          <article class="project-card project-card--tall">
+            <section class="project-card__media">
+              <img src="images/project-red.jpg" alt="Red Finger Building">
+            </section>
+            <section class="project-card__body">
+              <h4 class="project-card__name">Red Finger Building</h4>
+              <p class="project-card__type">Business Centers</p>
+            </section>
+          </article>
+
+          <article class="project-card project-card--short project-card--active">
+            <section class="project-card__media">
+              <img src="images/project-cubes.jpg" alt="Cubes Building">
+            </section>
+            <section class="project-card__body">
+              <h4 class="project-card__name">Cubes Building</h4>
+              <p class="project-card__type">Business Centers</p>
+              <a class="project-card__btn" href="#">VIEW PROJECT</a>
+            </section>
+          </article>
+
+          <article class="project-card project-card--tall">
+            <section class="project-card__media">
+              <img src="images/project-pencil.jpg" alt="The Pencil Building">
+            </section>
+            <section class="project-card__body">
+              <h4 class="project-card__name">The Pencil Building</h4>
+              <p class="project-card__type">Stores &amp; Malls</p>
+            </section>
+          </article>
+        </section>
+
+        <section class="projects__footer" aria-label="Projects footer">
+          <p class="projects__cta">Explore all our works</p>
+          <a class="projects__btn" href="#">VIEW PORTFOLIO</a>
+        </section>
+      </section>
+    </section>
+
+    <!-- ===== PARTNERS + TESTIMONIALS ===== -->
+    <section class="testimonials" aria-label="Partners and testimonials">
+      <section class="testimonials__inner">
+        <h2 class="partners__title">Supported by 12+ partners</h2>
+
+        <section class="partners__row" aria-label="Partners logos">
+          <img class="partner-logo" src="images/partner-01.png" alt="Partner 1">
+          <img class="partner-logo" src="images/partner-02.png" alt="Partner 2">
+          <img class="partner-logo" src="images/partner-03.png" alt="Partner 3">
+          <img class="partner-logo" src="images/partner-04.png" alt="Partner 4">
+          <img class="partner-logo" src="images/partner-05.png" alt="Partner 5">
+          <img class="partner-logo" src="images/partner-06.png" alt="Partner 6">
+        </section>
+
+        <article class="testimonial">
+          <section class="testimonial__left">
+            <h3 class="testimonial__title">What our clients are saying</h3>
+
+            <figure class="testimonial__person">
+              <img class="testimonial__avatar" src="images/testimonial-avatar.jpg" alt="Client photo">
+            </figure>
+
+            <p class="testimonial__text">
+              Ipsum aute sunt aliquip aute et occaecat. Anim minim do cillum eiusmod enim.
+              Consectetur magna cillum consequat minim laboris cillum laboris voluptate minim
+              proident exercitation ullamco.
+            </p>
+
+            <section class="testimonial__bottom">
+              <section>
+                <p class="testimonial__name">Shawn Edwards</p>
+                <p class="testimonial__role">Position, Company name</p>
+              </section>
+
+              <p class="testimonial__arrows" aria-hidden="true">
+                <span class="t-arrow">←</span>
+                <span class="t-arrow">→</span>
+              </p>
+            </section>
+          </section>
+
+          <section class="testimonial__right" aria-hidden="true"></section>
+
+          <img class="handshake" src="images/handshake.jpg" alt="Workers handshake">
+        </article>
+      </section>
+    </section>
+
+    <!-- ===== FACTS ===== -->
+    <section class="facts" aria-label="Some facts and figures">
+      <img class="facts__bg" src="images/facts-bg.png" alt="" aria-hidden="true">
+
+      <section class="facts__inner">
+        <h2 class="facts__title">Some facts and figures</h2>
+
+        <section class="facts__grid" aria-label="Facts">
+          <article class="fact">
+            <section class="fact__ring fact__ring--orange">
+              <span class="fact__value">98%</span>
+            </section>
+            <p class="fact__label">Totally satisfied clients</p>
+          </article>
+
+          <article class="fact">
+            <section class="fact__ring fact__ring--pink">
+              <span class="fact__value">20</span>
+            </section>
+            <p class="fact__label">Years of experience</p>
+          </article>
+
+          <article class="fact">
+            <section class="fact__ring fact__ring--blue">
+              <span class="fact__value">9452</span>
+            </section>
+            <p class="fact__label">Working hours spent</p>
+          </article>
+
+          <article class="fact">
+            <section class="fact__ring fact__ring--green">
+              <span class="fact__value">100%</span>
+            </section>
+            <p class="fact__label">Succeeded projects</p>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <!-- ===== RECENT NEWS ===== -->
+    <section class="news" id="news" aria-label="Recent news">
+      <section class="news__inner">
+        <h2 class="news__title">Recent news</h2>
+
+        <section class="news__grid" aria-label="News grid">
+          <article class="news-card news-card--big">
+            <img class="news-card__img" src="images/news-main.jpg" alt="Worker installing solar panels">
+            <section class="news-card__body">
+              <h3 class="news-card__headline">How to Build Climate Change-Resilient Infrastructure</h3>
+              <p class="news-card__meta">
+                Industry News <span class="dot">|</span> June 24, 2020 <span class="dot">|</span> 4 comments
+              </p>
+              <p class="news-card__text">
+                Ipsum aliquet nisi, hendrerit rhoncus quam tortor, maecenas faucibus.
+                Tincidunt aliquet sit vel, venenatis nulla. Integer bibendum turpis convallis enim...
+              </p>
+            </section>
+          </article>
+
+          <aside class="news__side" aria-label="More news">
+            <article class="news-card">
+              <img class="news-card__img" src="images/news-top.jpg" alt="Construction materials">
+              <section class="news-card__body">
+                <h3 class="news-card__headline news-card__headline--accent">How Construction Can Help Itself</h3>
+                <p class="news-card__meta">
+                  Innovation <span class="dot">|</span> June 12, 2020 <span class="dot">|</span> No comments
+                </p>
+              </section>
+            </article>
+
+            <article class="news-card">
+              <img class="news-card__img" src="images/news-bottom.jpg" alt="Flooring work">
+              <section class="news-card__body">
+                <h3 class="news-card__headline">Types of Flooring Materials</h3>
+                <p class="news-card__meta">
+                  Company News <span class="dot">|</span> December 1, 2019 <span class="dot">|</span> No comments
+                </p>
+              </section>
+            </article>
+          </aside>
+        </section>
+
+        <section class="news__footer" aria-label="News footer">
+          <p class="news__cta">Explore all our news posts</p>
+          <a class="news__btn" href="#">VIEW ALL NEWS</a>
+        </section>
+      </section>
+    </section>
+
+    <!-- ===== CONTACT + FOOTER ===== -->
+    <section class="contact-section" id="contacts" aria-label="Contact form">
+      <img class="contact__bg" src="images/contact-bg.jpg" alt="" />
+
+      <section class="contact__container">
+        <form class="contact__card" action="#" method="post">
+          <h2 class="contact__title">A quick way to discuss details</h2>
+
+          <label class="field">
+            <span class="field__label">Name*</span>
+            <input class="field__input" type="text" placeholder="Your name" />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Phone*</span>
+            <input class="field__input" type="tel" placeholder="Your phone number" />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Email</span>
+            <input class="field__input" type="email" placeholder="Your working email" />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Message*</span>
+            <textarea class="field__textarea" placeholder="Your message"></textarea>
+          </label>
+
+          <label class="agree">
+            <input class="agree__check" type="checkbox" />
+            <span>I agree to receive communications from Createx Construction Bureau.</span>
+          </label>
+
+          <button class="btn btn--primary contact__btn" type="submit">SEND REQUEST</button>
+        </form>
+      </section>
+    </section>
+
+    <footer class="footer" aria-label="Footer">
+      <section class="footer__inner">
+        <section class="footer__top">
+          <section class="footer__brand">
+            <p class="footer__logo">CREATE<span>X</span></p>
+
+            <nav class="footer__social" aria-label="Social links">
+              <a class="footer__social-link" href="#" aria-label="WhatsApp">
+                <img src="images/Whatsapp.png" alt="" />
+              </a>
+              <a class="footer__social-link" href="#" aria-label="Messanger">
+                <img src="images/Messanger.png" alt="" />
+              </a>
+              <a class="footer__social-link" href="#" aria-label="Facebook">
+                <img src="images/Facebook.png" alt="" />
+              </a>
+              <a class="footer__social-link" href="#" aria-label="Twitter">
+                <img src="images/Twitter.png" alt="" />
+              </a>
+              <a class="footer__social-link" href="#" aria-label="YouTube">
+                <img src="images/YouTube.png" alt="" />
+              </a>
+            </nav>
+
+            <p class="footer__about">
+              Createx Construction Bureau has been successfully operating in the USA
+              construction market since 2000. We are proud to offer you quality construction
+              and exemplary service. Our mission is to set the highest standards for construction sphere.
+            </p>
+          </section>
+
+          <section class="footer__subscribe">
+            <h3 class="footer__h">Let’s stay in touch</h3>
+
+            <form class="subscribe" action="#" method="post">
+              <input class="subscribe__input" type="email" placeholder="Your email address" required>
+              <button class="subscribe__btn" type="submit">SUBSCRIBE</button>
+            </form>
+
+            <p class="footer__note">
+              *Subscribe to our newsletter to receive communications and early updates from Createx
+              Construction Bureau.
+            </p>
+          </section>
+        </section>
+
+        <section class="footer__cols">
+          <section class="footer__col">
+            <h4 class="footer__colh">HEAD OFFICE</h4>
+            <p class="footer__text">
+              Address: 8502 Preston Rd. Inglewood, New York<br>
+              Call: (405) 555-0128<br>
+              Email: hello@createx.com
+            </p>
+          </section>
+
+          <section class="footer__col">
+            <h4 class="footer__colh">WHO WE ARE</h4>
+            <ul class="footer__list">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Available Positions</a></li>
+              <li><a href="#">Contacts</a></li>
+            </ul>
+          </section>
+
+          <section class="footer__col">
+            <h4 class="footer__colh">OUR EXPERIENCE</h4>
+            <ul class="footer__list">
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Work</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </section>
+        </section>
+
+        <section class="footer__bottom">
+          <p class="footer__copy">© All rights reserved. Made with ♥ by Createx Studio</p>
+
+          <a class="footer__totop" href="#top" aria-label="Go to top">
+            <span>GO TO TOP</span>
+            <span class="totop__box">↑</span>
+          </a>
+        </section>
+      </section>
+    </footer>
+  </main>
+</body>
+</html>
